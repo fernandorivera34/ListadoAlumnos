@@ -1,0 +1,14 @@
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/bin/Debug/net8.0/20251900154_Fernando_Rivera
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/bin/Debug/net8.0/20251900154_Fernando_Rivera.deps.json
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/bin/Debug/net8.0/20251900154_Fernando_Rivera.runtimeconfig.json
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/bin/Debug/net8.0/20251900154_Fernando_Rivera.dll
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/bin/Debug/net8.0/20251900154_Fernando_Rivera.pdb
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.GeneratedMSBuildEditorConfig.editorconfig
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.AssemblyInfoInputs.cache
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.AssemblyInfo.cs
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.csproj.CoreCompileInputs.cache
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.dll
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/refint/20251900154_Fernando_Rivera.dll
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.pdb
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/20251900154_Fernando_Rivera.genruntimeconfig.cache
+/home/asterki/Downloads/20251900154_Fernando_Rivera/20251900154_Fernando_Rivera/obj/Debug/net8.0/ref/20251900154_Fernando_Rivera.dll
